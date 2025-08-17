@@ -1,0 +1,44 @@
+# Basic 40 Linx commands
+
+1.  ls - > List directory
+2.  ls-a -> show hidden files
+3.  ls-l -> hidden files wirh more file details
+4.  pwd - > show the current directory
+5.  cd  - > Change directory
+6.  cd .. - > previous directory (going back to one directory)
+7.  mkdir ->sed to create  directory
+8.  touch - > used to create empty file
+9.  mv -> move or renanme files
+10. cp -> copy file
+11. rm -> remoe file or delete file
+12. rm -rf ->remove files and directory recursive force
+13. cat -> show inside content of file
+14. ln -> create symbolic links to other file(shortcut)
+15. clear -> clear the terminal display
+16. echo -> print any text that follows the command
+17. man - > access manual pages
+18. unanme -> used to get basic information about os
+19. whoami -> used to get actie username
+20. tar -> used to extract and compress the files
+21. greap - > search for string
+22. head -n - > return the specified number of lines from top
+23. tail -n -> return the specified number of line from bottom
+24. chmod- > used to change the permission of files
+25. sudo - > used to root user (administrator) or another user with elevated privileges
+27. export -> export enivornment variable
+28. ps - > display active proceesses
+29. ps-a -> display active proceesses with more details
+30. kill or kill all -> used to kill active processes by process id or name.
+31. df -> display disk file system information
+32. ifconfig - display network interface and IP address
+33. wget - used to download files from the internet
+34. curl - > used to fetch data from internet
+35. alias - > used to create a shortcut (custom command) for another command.
+36. zip -r -> used to zip  or compress the file or folder
+37. unzip -> used to unzip or decompress the files or folder
+38. whereit -> used to locate the binary, source, and man page for a command.
+39. whatis -> used to find what a commond is used
+40. top -> review active [rocees live with their system usage.]
+
+
+
